@@ -42,12 +42,16 @@ void loop() {
 }
 ```
 
-## TP W1-6 Led 7 segment
-### Partie 1 : Affichage des chiffres
-Montage : 
- TODO PHOTO
+## TP W1-6 - Led 7 segments
 
-Code : 
+### Partie 1 : affichage des chiffres
+
+Montage :
+
+TODO PHOTO
+
+Code :
+
 ```c
 int ledCentrale = 2;
 int ledHG = 3;
@@ -58,15 +62,12 @@ int ledB = 7;
 int ledBD = 8;
 int ledBG = 9;
 int inputByte;
-void setup() {
-  // put your setup code here, to run once:
-  
- Serial.begin(9600);
 
+void setup() {
+ Serial.begin(9600);
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
   if (Serial.available() > 0) {
                 // read the incoming byte:
                 inputByte = Serial.read();
@@ -164,7 +165,5 @@ void loop() {
       digitalWrite(ledB, LOW);
     break;
   }
-  
-
 }
 ```
