@@ -48,7 +48,7 @@ void loop() {
 
 Montage :
 
-TODO PHOTO
+ ![Montage](http://www.hostingpics.net/viewer.php?id=395815planmontage.jpg)
 
 Code :
 
