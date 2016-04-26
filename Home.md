@@ -8,5 +8,5 @@ Enseignant : M Richard Urunela
 
 ## Compte-rendu d'activités
 
-* [Jour 1](https://github.com/FPierre/esgi_iot/wiki/Home/_edit)
-* [Jour 2](https://github.com/FPierre/esgi_iot/wiki/Home/_edit)
+* [Jour 1](https://github.com/FPierre/esgi_iot/wiki/Jour-1)
+* [Jour 2](https://github.com/FPierre/esgi_iot/wiki/Jour-2)
