@@ -1,7 +1,7 @@
 # Mardi 26 Avril 2016
 
-* Installation de 2 Arduinos Nano (v2 et v3)
-* Installation du driver Virtual Com Port de FTDI : [téléchargement](http://www.ftdichip.com/Drivers/VCP.htm)
+* Installation de 2 [Arduinos Nano](https://www.arduino.cc/en/Guide/ArduinoNano) (v2 et v3)
+* Installation du driver Virtual Com Port de FTDI : [téléchargement](http://www.ftdichip.com/Drivers/VCP.htm) et [tuto pour Mac](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/mac)
 
 Mesurer l'intervalle de temps entre 2 instructions dans une boucle :
 
