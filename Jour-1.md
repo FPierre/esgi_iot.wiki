@@ -4,16 +4,9 @@
 * Installation de l'environnement de développement
 * Premiers tests de codes sur l'Arduino
 
-Blink :
+## Blink
 
-```c
-/*
-  Blink
-  Turns on an LED on for one second, then off for one second, repeatedly.
- 
-  This example code is in the public domain.
- */
- 
+```c 
 // Pin 13 has an LED connected on most Arduino boards.
 // give it a name:
 int led = 13;
