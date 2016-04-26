@@ -28,7 +28,7 @@ void loop() {
 
 
 ## Processing
-
+```java
 import processing.serial.*;
 import cc.arduino.*;
 Arduino arduino;
@@ -48,3 +48,4 @@ void draw()
   arduino.digitalWrite(ledPin, Arduino.LOW);
   delay(1000);
 }
+```
