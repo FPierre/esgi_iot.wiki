@@ -46,9 +46,11 @@ void loop() {
 
 ### Partie 1 : affichage des chiffres
 
-Montage :
+Schéma et montage :
 
- ![Montage](http://www.hostingpics.net/viewer.php?id=395815planmontage.jpg)
+ ![Schéma du montage](http://image.noelshack.com/fichiers/2016/17/1461687919-plan-montage.jpg)
+
+![Montage](http://image.noelshack.com/fichiers/2016/17/1461688024-img-20160426-162752.jpg)
 
 Code :
 
