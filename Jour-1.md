@@ -1,10 +1,10 @@
-## Lundi 25 Avril 2016
+# Lundi 25 Avril 2016
 
 * Cours sur IoT
 * Installation de l'environnement de développement
 * Premiers tests de codes sur l'Arduino
 
-### Blink
+Blink :
 
 ```c
 /*
