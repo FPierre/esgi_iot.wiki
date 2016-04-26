@@ -5,7 +5,7 @@
  * [driver](http://www.ftdichip.com/Drivers/VCP.htm)
  * dans l'IDE Arduino, sélectionner le type de carte dans **Tool** > **Board** > Arduino Nano ATmega328 ou **Tool** > **Board** > Arduino Nano ATmega168
 
-Mesure de l'intervalle de temps entre 2 instructions dans une boucle :
+## Mesure de l'intervalle de temps entre 2 instructions dans une boucle
 
 ```c
 void setup() {
@@ -23,7 +23,7 @@ void loop() {
 }
 ```
 
-Blink avec une LED :
+## Blink avec une LED
 
 TODO: uploader photo montage
 
