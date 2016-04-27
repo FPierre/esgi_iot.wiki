@@ -145,6 +145,8 @@ void blink() {
 
 ## TP W1-1 - port série et tick
 
+Le but de ce TP et de récupérer des informations via le port série en utilisant un script python
+
 code python pour la récupération des données sur une machine
 ```python
 #!/usr/bin/python
@@ -197,3 +199,11 @@ void loop() {
   tempsDepart = millis();
 }
 ```
+
+
+#### Problèmes rencontrés 
+*Installation de pip et de pyserial sous mac
+    https://pip.pypa.io/en/stable/installing/
+*Fermeture du port après un signal SIGINT
+    http://stackoverflow.com/questions/13180941/how-to-kill-a-while-loop-with-a-keystroke
+
