@@ -25,7 +25,7 @@ void loop() {
 
 ## Blink avec une LED
 
-TODO: uploader photo montage
+![Montage Blink](http://image.noelshack.com)
 
 ```c
 int led = 9;
