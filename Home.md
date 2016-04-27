@@ -15,13 +15,13 @@
 * [PWM](https://github.com/FPierre/esgi_iot/wiki/TP-W1-5---PWM)
 * [Segment](https://github.com/FPierre/esgi_iot/wiki/TP-W1-6---segment)
 
-## Lundi 25 Avril 2016
+### Lundi 25 Avril 2016
 
 * Cours sur IoT
 * Installation de l'environnement de développement
 * Premiers tests de codes sur l'Arduino
 
-### Blink
+#### Blink
 
 ```c 
 // Pin 13 has an LED connected on most Arduino boards.
