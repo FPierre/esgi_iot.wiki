@@ -1,4 +1,4 @@
-# TP W1-4 - Bouton et interruptions
+# TP W1-4 - Bouton
 
 ## Montage
 
