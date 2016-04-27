@@ -142,3 +142,31 @@ void blink() {
   state = !state;
 }
 ``` 
+
+## TP W1-1 - port série et tick
+
+code python pour la récupération des données sur une machine
+```python
+#!/usr/bin/python
+from serial import Serial
+import time
+#bibliothéque pour la fonction sleep
+serial_port = Serial(port='/dev/tty.wchusbserial1420',baudrate=9600)
+#ouverture du port lié au arduino
+#l'IDE doit être fermé pour que le port soit fermé
+try:
+	while True :
+		#lecture de l'entrée sur le port
+		line=serial_port.readline()	
+		#verification de la donnée. si celle ci est nul, on affiche rien
+		if line is not None:
+			print(line);
+		#vide du buffer au niveau du port
+		serial_port.flush();
+
+except KeyboardInterrupt:
+	pass
+	serial_port.close()
+	#Fermeture du port en cas de ctrl +c
+
+```
