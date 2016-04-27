@@ -9,3 +9,7 @@
 ## Compte-rendu d'activités
 
 * [Projet](https://github.com/FPierre/esgi_iot/wiki/Projet)
+* [Série](https://github.com/FPierre/esgi_iot/wiki/TP-W1-2----S%C3%A9rie)
+* [Processing](https://github.com/FPierre/esgi_iot/wiki/TP-W1-3---Processing)
+* [Bouton](https://github.com/FPierre/esgi_iot/wiki/TP-W1-4---Bouton)
+* [Segment](https://github.com/FPierre/esgi_iot/wiki/TP-W1-6---Led-7-segments)
