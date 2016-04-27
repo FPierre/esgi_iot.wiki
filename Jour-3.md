@@ -202,8 +202,8 @@ void loop() {
 
 
 #### Problèmes rencontrés 
-*Installation de pip et de pyserial sous mac
+* Installation de pip et de pyserial sous mac
     https://pip.pypa.io/en/stable/installing/
-*Fermeture du port après un signal SIGINT
+* Fermeture du port après un signal SIGINT
     http://stackoverflow.com/questions/13180941/how-to-kill-a-while-loop-with-a-keystroke
 
