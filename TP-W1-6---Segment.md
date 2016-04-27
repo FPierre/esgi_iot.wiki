@@ -1,4 +1,4 @@
-# TP W1-6 - Led 7 segments
+# TP W1-6 - Segment
 
 ## Affichage des chiffres
 
