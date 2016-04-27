@@ -10,4 +10,5 @@
 
 * [Jour 1](https://github.com/FPierre/esgi_iot/wiki/Jour-1)
 * [Jour 2](https://github.com/FPierre/esgi_iot/wiki/Jour-2)
+* [Jour 2](https://github.com/FPierre/esgi_iot/wiki/Jour-3)
 * [Projet](https://github.com/FPierre/esgi_iot/wiki/Projet)
