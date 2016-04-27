@@ -170,3 +170,30 @@ except KeyboardInterrupt:
 	#Fermeture du port en cas de ctrl +c
 
 ```
+
+
+Code c Arduino pour la transmission du  temps depuis l'allumage de l'Arduino
+```c
+// the setup function runs once when you press reset or power the board 
+unsigned long tempsDepart;
+void setup() {
+  //initialisation de la fréquence de transmission des symboles
+  Serial.begin(9600);
+  //récupération du nombre de milliseconde au setup
+  tempsDepart = millis();
+  //tant que le port série n'est pas disponible
+  //Dans le cadre de l'atelier, la boucle n'a jamais été parcourue.
+  while(!Serial){
+    Serial.println(" ok init finish");
+  }
+}
+
+// the loop function runs over and over again forever
+void loop() {
+      Serial.print(" $$> ");
+      Serial.print(tempsDepart);
+      Serial.print("\n");
+      delay(500);
+  tempsDepart = millis();
+}
+```
