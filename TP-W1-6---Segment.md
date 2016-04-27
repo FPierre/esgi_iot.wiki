@@ -139,6 +139,7 @@ void loop() {
 ## Led à segments avec 74HC585
 
 - Led à segments
+
 ![led-segments](http://www.electroschematics.com/wp-content/uploads/2014/01/7-segment-led-display.png)
 
 - 74HC585
@@ -203,6 +204,7 @@ void loop() {
 
 ### Problèmes rencontrés
 
-![](http://www.pngfactory.net/_png/_thumb/15336-DjpOner-TetedemortSkull.png) - Faire attention au sens du montage de la 74HC585.
+![](http://www.pngfactory.net/_png/_thumb/15336-DjpOner-TetedemortSkull.png)
 
-Une fois le bon sens rétabli aucun problème de fonctionnement avec un effet de leds qui s'allument successivement.
+* Faire attention au sens du montage de la 74HC585.
+* Une fois le bon sens rétabli aucun problème de fonctionnement avec un effet de leds qui s'allument successivement.
