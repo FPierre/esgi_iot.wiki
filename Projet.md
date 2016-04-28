@@ -187,3 +187,26 @@ Si l'utilisateur nobody n'est pas disponible, on lui définit un password
 ```bash
 passwd nobody
 ```
+
+détecter la présence de personne
+```python
+import RPi.GPIO as GPIO
+import time
+import subprocess
+GPIO.setwarnings(False)
+GPIO.setmode(GPIO.BOARD)
+GPIO.setup(11, GPIO.IN)         #Read output from PIR motion sensor
+cmd = "sudo /home/pi/Developpement/rf/433Utils/RPi_utils/codesend " #cmd execute to set the led on
+mode = 2    #2 led is off
+            #1 led is on
+while True:
+        i=GPIO.input(11)
+        if i==0:                 #When output from motion sensor is LOW
+                print "No intruders",i
+                mode = 2
+        elif i==1:               #When output from motion sensor is HIGH
+                print "Intruder detected",i
+                mode =1
+        subprocess.call([cmd + str(mode)],shell=True)
+        time.sleep(0.1)
+```
