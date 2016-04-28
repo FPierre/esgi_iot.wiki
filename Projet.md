@@ -1,24 +1,60 @@
 # Projet
 
-Achat des composants suivants :
+## Contexte
+
+Objet connecté à utiliser dans une entreprise.
+
+Utilisé dans le cadre du projet annuel de 5ème année IAM.
+
+## Besoin initial
+
+Prévenir les employés de l'entreprise de la disponibilité des salles de réunions et de travail.
+
+Les personnes étant à l'intérieur ou l'extérieur d'une salle doivent pouvoir activer et désactiver un signal (lumineux à priori), afin d'indiquer l'état "ne pas déranger".
+
+## Cas d'usage
+
+Départ à priori sur la techologie Bluetooth, pour sa capacité de connexion aux smartphones Android.
+
+## Déroulement du projet
+
+### Phase 1 - la désillusion
+
+#### Démarrage
+
+Pour remplir le besoin, il était prévu d'utiliser la technologie Bluetooth.
+
+En conséquence, nous avons acheté les composants suivants :
 
 * LED 10mm rouge x2
-* Arduino
-* Shield "BLE MIini" de Redbearlab (Bluetooth 4.0)
-* Piles 9v
+* [DccDuino Uno](https://www.google.fr/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=dccduino%20uno)
+* [Shield BLE Mini](http://redbearlab.com/blemini/) de Redbearlab (Bluetooth 4.0)
+* Piles 9v x2
 
-## Réflexion
-Après des essais nous nous sommes rendu compte que le Bluetooth pouvais être un problème si il doit être piloté par un téléphone Android.
-Nous devons envisager plusieurs pistes : 
- - Connecter les arduino en bluetooth au Raspberry Pi 3 en BLE et appeler le Raspberry par websocket ou autre
- - Seulement l'admin peut modifier l'état de la salle et donc un seul appareil Android.
- - Partir sur une autre technologie mais elle ne pourra pas s'intégrer à notre modèle du projet annuel.
+#### Constat
+
+Nous avons monté le Shield BLE Mini sur le DccDuino Uno.
+Redbearlab fourni des applications Android simples, pour tester la connexion au Shield.
+
+Après des essais de connexion entre Android et le Shield, nous nous sommes rendu compte que le protocole  Bluetooth en lui-même pouvait être complexe.
+
+Nous avons envisagé d'autres pistes : 
+
+* Pour rappel, le Raspberry Pi 3 a une puce Bluetooth intégrée. Il aurait été possible de connecter les Arduinos en Bluetooth au Raspberry Pi 3 et appeler le Raspberry par websocket ou autre
+
+* Seulement l'admin peut modifier l'état de la salle et donc un seul appareil Android.
+
+* Partir sur une autre technologie mais elle ne pourra pas s'intégrer à notre modèle du projet annuel.
 
 ## Virage technologique
-Le Bluetooth fut difficile à prendre en main, et au final peut adapté à nos besoins.
 
 Nous voulons partir sur du FH pour le signal du raspberry vers les Arduinos. L'un des avantages est de ne pas avoir d'appairage préalable.
 Donc nous connecterons l'émetteur FH sur les GPIO du raspberry.
+
 Les parties à faire :
-- Client Arduino avec montage LED (Si possible aller jusqu'à la version fonctionnant sur pile avec interrupteur).
-- Serveur Rasberry Pi qui doit émettre un ```0``` ou ```1```. Celui ci doit être contrôlable depuis un site internet ou une API.
+
+* Client Arduino avec montage LED (Si possible aller jusqu'à la version fonctionnant sur pile avec interrupteur).
+
+* Serveur Rasberry Pi qui doit émettre un ```0``` ou ```1```. Celui ci doit être contrôlable depuis un site internet ou une API.
+
+### Phase 2 - la contre-attaque
