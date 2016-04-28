@@ -101,3 +101,31 @@ pi ALL=(ALL) NOPASSWD: ALL
 nobody ALL=(ALL) NOPASSWD:/home/pi/Developpement/rf/433Utils/RPi_utils/codesend 
 (END)
 ```
+
+
+Log serveur :
+```bash
+Serveur actif sur le port : 8888
+10.33.1.41 - - [28/Apr/2016 11:57:42] "GET /led.py?mode=1 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:57:47] "GET /led.py?mode=2 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:57:47] "GET /led.py?mode=2 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:57:50] "GET /led.py?mode=1 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:57:52] "GET /led.py?mode=2 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:58:15] "GET /led.py?mode=1 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:58:15] "GET /led.py?mode=1 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:58:19] "GET /led.py?mode=2 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 11:58:19] "GET /led.py?mode=2 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 12:00:57] "GET /led.py?mode=1 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 12:00:58] "GET /led.py?mode=1 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 12:01:00] "GET /led.py?mode=2 HTTP/1.1" 200 -
+10.33.1.41 - - [28/Apr/2016 12:01:01] "GET /led.py?mode=2 HTTP/1.1" 200 -
+10.33.2.64 - - [28/Apr/2016 12:02:31] "GET /led.py?mode=1 HTTP/1.1" 200 -
+10.33.2.64 - - [28/Apr/2016 12:02:32] code 404, message No such CGI script ('//favicon.ico')
+10.33.2.64 - - [28/Apr/2016 12:02:32] "GET /favicon.ico HTTP/1.1" 404 -
+10.33.2.178 - - [28/Apr/2016 12:02:36] "GET /index.py HTTP/1.1" 200 -
+10.33.2.178 - - [28/Apr/2016 12:02:36] code 404, message No such CGI script ('//favicon.ico')
+10.33.2.178 - - [28/Apr/2016 12:02:36] "GET /favicon.ico HTTP/1.1" 404 -
+10.33.2.178 - - [28/Apr/2016 12:02:44] "GET /led.py?mode=2 HTTP/1.1" 200 -
+
+
+```
