@@ -212,6 +212,10 @@ while True:
 ```
 
 Partie Arduino : 
+   Montage : 
+![](http://image.noelshack.com/fichiers/2016/17/1461849273-schemamontagearduinorfled.png)
+![](http://image.noelshack.com/fichiers/2016/17/1461849341-schemaarduinorfled.png)
+
    CODE : 
 ```c
 /*
