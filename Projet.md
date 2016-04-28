@@ -16,19 +16,17 @@ Les personnes étant à l'intérieur ou l'extérieur d'une salle doivent pouvoir
 
 Les salles ayant plusieurs portes d'accès, le signal lumineux doit être visible sur toutes ces portes.
 
-> Conséquence : système d'affichage dupliqué
+> Conséquence : système d'affichage dupliqué.
 
 De même, un système de transfert de données par câbles (Ethernet par exemple) n'est pas envisageable pour des raisons d'esthétique.
 
 > Conséquence : système sans fil.
 
-Les prises électriques de l'entreprises n'étant pas forcément disponible ou bien positionnées, le système
+Les prises électriques de l'entreprises n'étant pas forcément disponible ou bien positionnées, le système doit être alimenté par piles ou batterie.
 
 > Conséquence : système autonome sur batterie ou pile.
 
 ## Cas d'usage
-
-Départ à priori sur la techologie Bluetooth, pour sa capacité de connexion aux smartphones Android.
 
 ## Déroulement du projet
 
@@ -56,7 +54,7 @@ Nous avons envisagé d'autres pistes :
 
 * Pour rappel, le Raspberry Pi 3 a une puce Bluetooth intégrée. Il aurait été possible de connecter les Arduinos en Bluetooth au Raspberry Pi 3 et appeler le Raspberry par websocket ou autre
 
-* Seulement l'admin peut modifier l'état de la salle et donc un seul appareil Android.
+* Seul l'admininstrateur peut modifier l'état de disponibilité de la salle et donc un seul appareil Android.
 
 * Partir sur une autre technologie mais elle ne pourra pas s'intégrer à notre modèle du projet annuel.
 
@@ -72,3 +70,7 @@ Les parties à faire :
 * Serveur Rasberry Pi qui doit émettre un ```0``` ou ```1```. Celui ci doit être contrôlable depuis un site internet ou une API.
 
 ### Phase 2 - la contre-attaque
+
+#### Démarrage
+
+Nous avons testé la technologie FH avec un émetteur récepteur FH (cf 
