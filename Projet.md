@@ -210,3 +210,51 @@ while True:
         subprocess.call([cmd + str(mode)],shell=True)
         time.sleep(0.1)
 ```
+
+Partie Arduino : 
+   CODE : 
+```c
+/*
+  RF_Sniffer
+  
+  Hacked from https://github.com/sui77/rc-switch
+  
+  by @justy to provide a handy RF code sniffer
+*/
+
+#include <RCSwitch.h>
+RCSwitch mySwitch = RCSwitch();
+#define led 9
+void setup() {
+  pinMode(led, OUTPUT);
+  Serial.begin(9600);
+  mySwitch.enableReceive(0);  // Receiver on interrupt 0 => that is pin #2
+  Serial.println("En attente de réception");
+}
+
+void loop() {
+  
+  if (mySwitch.available()) {
+    int value = mySwitch.getReceivedValue();
+    if (value == 0) {
+      Serial.print("Unknown encoding");
+    } else {
+      Serial.print("Received ");
+      Serial.print( mySwitch.getReceivedValue() );
+      Serial.print(" / ");
+      Serial.print( mySwitch.getReceivedBitlength() );
+      Serial.print("bit ");
+      Serial.print("Protocol: ");
+      Serial.println( mySwitch.getReceivedProtocol() );
+      if(mySwitch.getReceivedValue() == 1) {
+        digitalWrite(led, HIGH);
+      } else if (mySwitch.getReceivedValue() == 2) {
+        digitalWrite(led, LOW);
+      }
+      
+    }
+    delay(500);
+    mySwitch.resetAvailable();
+  }
+}
+```
