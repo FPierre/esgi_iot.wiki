@@ -102,8 +102,8 @@ nobody ALL=(ALL) NOPASSWD:/home/pi/Developpement/rf/433Utils/RPi_utils/codesend
 (END)
 ```
 
+Logs serveur
 
-Log serveur :
 ```bash
 Serveur actif sur le port : 8888
 10.33.1.41 - - [28/Apr/2016 11:57:42] "GET /led.py?mode=1 HTTP/1.1" 200 -
@@ -126,13 +126,10 @@ Serveur actif sur le port : 8888
 10.33.2.178 - - [28/Apr/2016 12:02:36] code 404, message No such CGI script ('//favicon.ico')
 10.33.2.178 - - [28/Apr/2016 12:02:36] "GET /favicon.ico HTTP/1.1" 404 -
 10.33.2.178 - - [28/Apr/2016 12:02:44] "GET /led.py?mode=2 HTTP/1.1" 200 -
-
-
 ```
 
+Serveur web python
 
-
-Serveur web en python : 
 ```python
 
 #!/usr/bin/python
@@ -152,10 +149,9 @@ httpd = server(server_address, handler)
 httpd.serve_forever()
 ```
 
+Fichier de contrôle de la LED
 
-fichier de contrôle de la led
 ```python
-
 #!/usr/bin/env python
 # -*- coding: utf-8 -*
 
@@ -182,21 +178,22 @@ html = """<!DOCTYPE html>
 print(html)
 ```
 
+Si l'utilisateur `nobody` n'est pas disponible, on le défini par password
 
-Si l'utilisateur nobody n'est pas disponible, on lui définit un password
 ```bash
-passwd nobody
+$ passwd nobody
 ```
 
-détecter la présence de personne
+Détecter la présence de mouvements
+
 ```python
 import RPi.GPIO as GPIO
 import time
 import subprocess
 GPIO.setwarnings(False)
 GPIO.setmode(GPIO.BOARD)
-GPIO.setup(11, GPIO.IN)         #Read output from PIR motion sensor
-cmd = "sudo /home/pi/Developpement/rf/433Utils/RPi_utils/codesend " #cmd execute to set the led on
+GPIO.setup(11, GPIO.IN) # Read output from PIR motion sensor
+cmd = "sudo /home/pi/Developpement/rf/433Utils/RPi_utils/codesend " # cmd execute to set the led on
 mode = 2    #2 led is off
             #1 led is on
 while True:
@@ -211,12 +208,15 @@ while True:
         time.sleep(0.1)
 ```
 
-Partie Arduino : 
-   Montage : 
+Partie Arduino
+
+Montage
+
 ![](http://image.noelshack.com/fichiers/2016/17/1461849273-schemamontagearduinorfled.png)
 ![](http://image.noelshack.com/fichiers/2016/17/1461849341-schemaarduinorfled.png)
 
-   CODE : 
+Code
+
 ```c
 /*
   RF_Sniffer
