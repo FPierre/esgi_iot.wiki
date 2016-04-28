@@ -151,3 +151,32 @@ print "Serveur actif sur le port :", PORT
 httpd = server(server_address, handler)
 httpd.serve_forever()
 ```
+
+
+fichier de contrôle de la led
+```python
+
+#!/usr/bin/env python
+# -*- coding: utf-8 -*
+
+import cgi
+import subprocess
+
+form = cgi.FieldStorage()
+print("Content-type: text/html; charset=utf-8\n")
+print(form.getvalue("mode"))
+mode = form.getvalue("mode")
+cmd = "sudo /home/pi/Developpement/rf/433Utils/RPi_utils/codesend "+mode
+subprocess.call([cmd],shell=True)
+
+html = """<!DOCTYPE html>
+<head>
+    <title>Mon programme</title>
+</head>
+<body>
+ 
+</body>
+</html>
+"""
+
+print(html)
