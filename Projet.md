@@ -12,6 +12,20 @@ Prévenir les employés de l'entreprise de la disponibilité des salles de réun
 
 Les personnes étant à l'intérieur ou l'extérieur d'une salle doivent pouvoir activer et désactiver un signal (lumineux à priori), afin d'indiquer l'état "ne pas déranger".
 
+> Conséquence : système sans fil.
+
+Les salles ayant plusieurs portes d'accès, le signal lumineux doit être visible sur toutes ces portes.
+
+> Conséquence : système d'affichage dupliqué
+
+De même, un système de transfert de données par câbles (Ethernet par exemple) n'est pas envisageable pour des raisons d'esthétique.
+
+> Conséquence : système sans fil.
+
+Les prises électriques de l'entreprises n'étant pas forcément disponible ou bien positionnées, le système
+
+> Conséquence : système autonome sur batterie ou pile.
+
 ## Cas d'usage
 
 Départ à priori sur la techologie Bluetooth, pour sa capacité de connexion aux smartphones Android.
@@ -22,7 +36,7 @@ Départ à priori sur la techologie Bluetooth, pour sa capacité de connexion au
 
 #### Démarrage
 
-Pour remplir le besoin, il était prévu d'utiliser la technologie Bluetooth.
+Pour remplir le besoin, il était prévu d'utiliser la technologie Bluetooth. En effet, sa capacité de connexion aux smartphones Android et
 
 En conséquence, nous avons acheté les composants suivants :
 
