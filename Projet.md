@@ -181,3 +181,9 @@ html = """<!DOCTYPE html>
 
 print(html)
 ```
+
+
+Si l'utilisateur nobody n'est pas disponible, on lui définit un password
+```bash
+passwd nobody
+```
