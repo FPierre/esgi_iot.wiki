@@ -14,6 +14,7 @@ Nous devons envisager plusieurs pistes :
  - Seulement l'admin peut modifier l'état de la salle et donc un seul appareil Android.
  - Partir sur une autre technologie mais elle ne pourra pas s'intégrer à notre modèle du projet annuel.
 
+## Virage technologique
 Le Bluetooth fut difficile à prendre en main, et au final peut adapté à nos besoins.
 
 Nous voulons partir sur du FH pour le signal du raspberry vers les Arduinos. L'un des avantages est de ne pas avoir d'appairage préalable.
