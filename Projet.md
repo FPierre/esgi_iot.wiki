@@ -40,7 +40,7 @@ Indépendamment de l'endroit où se trouve un employé, il pourra activer/désac
 
 Pour remplir le besoin, il était prévu d'utiliser la technologie Bluetooth. En effet, sa capacité de connexion aux smartphones Android et
 
-En conséquence, nous avons acheté les composants suivants :
+Nous avons donc acheté les composants suivants :
 
 * LED 10mm rouge x2
 * [DccDuino Uno](https://www.google.fr/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=dccduino%20uno)
