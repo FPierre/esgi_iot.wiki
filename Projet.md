@@ -30,6 +30,8 @@ Les travaux effectués en cours seront utilisés dans le cadre du projet annuel 
 
 ## Cas d'usage
 
+Indépendamment de l'endroit où se trouve un employé, il pourra activer/désactiver le signal lumineux indiquant que la salle de réunion est disponible ou non.
+ 
 ## Déroulement du projet
 
 ### Phase 1 - la désillusion
