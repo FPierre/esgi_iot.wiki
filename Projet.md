@@ -31,20 +31,29 @@ Les travaux effectués en cours seront utilisés dans le cadre du projet annuel 
 ## Cas d'usage
 
 Indépendamment de l'endroit où se trouve un employé, il pourra activer/désactiver le signal lumineux indiquant que la salle de réunion est disponible ou non.
- 
+
+## Description technique
+
+* Client Arduino avec montage LED (Si possible aller jusqu'à la version fonctionnant sur pile avec interrupteur).
+
+* Serveur Rasberry Pi qui doit émettre un ```0``` ou ```1```. Celui ci doit être contrôlable depuis un site internet ou une API.
+
 ## Déroulement du projet
 
 ### Phase 1 - la désillusion
 
 #### Démarrage
 
-Pour remplir le besoin, il était prévu d'utiliser la technologie Bluetooth. En effet, sa capacité de connexion aux smartphones Android et
+Pour remplir le besoin, il était prévu d'utiliser la technologie Bluetooth.
 
 Nous avons donc acheté les composants suivants :
 
 * LED 10mm rouge x2
+
 * [DccDuino Uno](https://www.google.fr/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=dccduino%20uno)
+
 * [Shield BLE Mini](http://redbearlab.com/blemini/) de Redbearlab (Bluetooth 4.0)
+
 * Piles 9v x2
 
 #### Constat
@@ -62,26 +71,19 @@ Nous avons envisagé d'autres pistes :
 
 * Partir sur une autre technologie mais elle ne pourra pas s'intégrer à notre modèle du projet annuel.
 
-## Virage technologique
-
-Nous voulons partir sur du FH pour le signal du raspberry vers les Arduinos. L'un des avantages est de ne pas avoir d'appairage préalable.
-Donc nous connecterons l'émetteur FH sur les GPIO du raspberry.
-
-Les parties à faire :
-
-* Client Arduino avec montage LED (Si possible aller jusqu'à la version fonctionnant sur pile avec interrupteur).
-
-* Serveur Rasberry Pi qui doit émettre un ```0``` ou ```1```. Celui ci doit être contrôlable depuis un site internet ou une API.
-
 ### Phase 2 - la contre-attaque
 
 #### Démarrage
 
-Nous avons testé la technologie FH avec un émetteur récepteur FH (cf 
+Nous avons testé la technologie FH avec un émetteur récepteur RF (cf 
+
+Nous voulons partir sur du FH pour le signal du raspberry vers les Arduinos. L'un des avantages est de ne pas avoir d'appairage préalable.
+Donc nous connecterons l'émetteur FH sur les GPIO du raspberry.
 
 fichier /etc/sudoers
+
 ```bash
-pi@raspberrypi:~ $ sudo less /etc/sudoers
+$ sudo less /etc/sudoers
 
 Defaults        secure_path="/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 
