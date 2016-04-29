@@ -2,29 +2,31 @@
 
 ## Contexte
 
-Objet connecté à utiliser dans une entreprise.
+Création d'un objet connecté à utiliser dans une entreprise.
 
-Utilisé dans le cadre du projet annuel de 5ème année IAM.
+Les travaux effectués en cours seront utilisés dans le cadre du projet annuel de 5ème année IAM.
 
 ## Besoin initial
 
-Prévenir les employés de l'entreprise de la disponibilité des salles de réunions et de travail.
+* Prévenir les employés de l'entreprise de la disponibilité des salles de réunion.
 
-Les personnes étant à l'intérieur ou l'extérieur d'une salle doivent pouvoir activer et désactiver un signal (lumineux à priori), afin d'indiquer l'état "ne pas déranger".
+> Conséquence : émission d'un signal lumineux.
+
+* Les personnes étant à l'intérieur ou l'extérieur d'une salle de réunion doivent pouvoir activer/désactiver le signal afin d'indiquer l'état "ne pas déranger". Selon l'agencement définitif du système, les employés n'auront pas forcément un visuel du signal, depuis l'intérieur d'une salle de réunion.
+
+> Conséquence : système sans fil
+
+* Les salles de réunion ayant plusieurs portes d'accès, le signal lumineux doit être perceptible sur toutes ces portes.
+
+> Conséquence : système lumineux dupliqué.
+
+* Un système de modification du signal lumineux par câble (Ethernet par exemple) n'est pas envisageable pour des raisons d'esthétique.
 
 > Conséquence : système sans fil.
 
-Les salles ayant plusieurs portes d'accès, le signal lumineux doit être visible sur toutes ces portes.
+* Les prises électriques de l'entreprise n'étant pas forcément disponibles ou bien positionnées, le système doit être alimenté par pile ou batterie.
 
-> Conséquence : système d'affichage dupliqué.
-
-De même, un système de transfert de données par câbles (Ethernet par exemple) n'est pas envisageable pour des raisons d'esthétique.
-
-> Conséquence : système sans fil.
-
-Les prises électriques de l'entreprises n'étant pas forcément disponible ou bien positionnées, le système doit être alimenté par piles ou batterie.
-
-> Conséquence : système autonome sur batterie ou pile.
+> Conséquence : système autonome sur pile.
 
 ## Cas d'usage
 
