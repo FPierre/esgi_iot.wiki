@@ -216,7 +216,7 @@ while True:
 
 Partie Arduino
 
-Montage
+Montage prototype
 
 ![](http://image.noelshack.com/fichiers/2016/17/1461849273-schemamontagearduinorfled.png)
 ![](http://image.noelshack.com/fichiers/2016/17/1461849341-schemaarduinorfled.png)
@@ -234,18 +234,34 @@ Code
 
 #include <RCSwitch.h>
 RCSwitch mySwitch = RCSwitch();
-#define led 9
+#define led 9 
 void setup() {
   pinMode(led, OUTPUT);
+  digitalWrite(led, HIGH);
   Serial.begin(9600);
-  mySwitch.enableReceive(0);  // Receiver on interrupt 0 => that is pin #2
+  mySwitch.enableReceive(0);  // Receiver on interrupt 0 => that is pin #2 for UNO and #3 for pro micro
+  
+  digitalWrite(led, HIGH);
+  delay(500);
+  digitalWrite(led, LOW);
+  delay(500);  
+  digitalWrite(led, HIGH);
+  delay(500);
+  digitalWrite(led, LOW);
+  delay(500);
+  digitalWrite(led, HIGH);
+  delay(500);
+  digitalWrite(led, LOW); 
+  delay(500);
   Serial.println("En attente de réception");
 }
 
 void loop() {
   
   if (mySwitch.available()) {
+    
     int value = mySwitch.getReceivedValue();
+    
     if (value == 0) {
       Serial.print("Unknown encoding");
     } else {
@@ -256,15 +272,23 @@ void loop() {
       Serial.print("bit ");
       Serial.print("Protocol: ");
       Serial.println( mySwitch.getReceivedProtocol() );
-      if(mySwitch.getReceivedValue() == 1) {
+      if(mySwitch.getReceivedValue() == 1) { 
+        Serial.println("value 1");
         digitalWrite(led, HIGH);
       } else if (mySwitch.getReceivedValue() == 2) {
         digitalWrite(led, LOW);
+        Serial.println("value 2");
       }
-      
     }
     delay(500);
-    mySwitch.resetAvailable();
+    mySwitch.resetAvailable(); 
   }
 }
 ```
+
+Montage final : 
+![](http://image.noelshack.com/fichiers/2016/17/1462121160-img-20160429-141150.jpg)
+Recto : 
+![](http://image.noelshack.com/fichiers/2016/17/1462121533-img-20160429-130711.jpg)
+Verso : 
+![](http://image.noelshack.com/fichiers/2016/17/1462121605-img-20160429-130720.jpg)
