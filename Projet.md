@@ -8,15 +8,15 @@ Les travaux effectués en cours seront utilisés dans le cadre du projet annuel 
 
 ## Besoin initial
 
-* Prévenir les employés de l'entreprise de la disponibilité des salles de réunion.
+* Prévenir les employés de l'entreprise de la disponibilité des salles de l'équipe.
 
 > Conséquence : émission d'un signal lumineux.
 
-* Les personnes étant à l'intérieur ou l'extérieur d'une salle de réunion doivent pouvoir activer/désactiver le signal afin d'indiquer l'état "ne pas déranger". Selon l'agencement définitif du système, les employés n'auront pas forcément un visuel du signal, depuis l'intérieur d'une salle de réunion.
+* Les personnes étant à l'intérieur ou l'extérieur de la salle doivent pouvoir activer/désactiver le signal afin d'indiquer l'état "ne pas déranger". Selon l'agencement définitif du système, les employés n'auront pas forcément un visuel du signal, depuis l'intérieur de la salle.
 
 > Conséquence : système sans fil
 
-* Les salles de réunion ayant plusieurs portes d'accès, le signal lumineux doit être perceptible sur toutes ces portes.
+* La salle de l'équipe ayant plusieurs portes d'accès, le signal lumineux doit être perceptible sur toutes ces portes.
 
 > Conséquence : système lumineux dupliqué.
 
@@ -30,7 +30,7 @@ Les travaux effectués en cours seront utilisés dans le cadre du projet annuel 
 
 ## Cas d'usage
 
-Indépendamment de l'endroit où se trouve un employé, il pourra activer/désactiver le signal lumineux indiquant que la salle de réunion est disponible ou non.
+Indépendamment de l'endroit où se trouve un employé, il pourra activer/désactiver le signal lumineux indiquant que la salle est disponible ou non.
 
 ## Description technique
 
